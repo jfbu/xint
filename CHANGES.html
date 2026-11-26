@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="generator" content="pandoc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <meta name="author" content="xint 2.0a1" />
+  <meta name="author" content="xint 2.0a2" />
   <title>CHANGE LOG</title>
   <style>
     /* Default styles provided by pandoc.
@@ -177,11 +177,13 @@
 <body>
 <header id="title-block-header">
 <h1 class="title">CHANGE LOG</h1>
-<p class="author">xint 2.0a1</p>
-<p class="date">2026/11/01</p>
+<p class="author">xint 2.0a2</p>
+<p class="date">2026/11/26</p>
 </header>
 <nav id="TOC" role="doc-toc">
 <ul>
+<li><a href="#a2-20261126"
+id="toc-a2-20261126"><code>2.0a2 (2026/11/26)</code></a></li>
 <li><a href="#a1-20261101"
 id="toc-a1-20261101"><code>2.0a1 (2026/11/01)</code></a></li>
 <li><a href="#q-20261031"
@@ -600,10 +602,34 @@ id="toc-section-9"><code>1.03 (2013/04/14)</code></a></li>
 id="toc-section-10"><code>1.0 (2013/03/28)</code></a></li>
 </ul>
 </nav>
-<pre><code>Source:  xint-calx.dtx 2.0a1 2026/11/01
+<pre><code>Source:  xint-calx.dtx 2.0a2 2026/11/26
 Author:  Jean-François B.
 Info:    Expandable operations on big integers, decimals, fractions
 License: LPPL 1.3c</code></pre>
+<h2 id="a2-20261126"><code>2.0a2 (2026/11/26)</code></h2>
+<p>At the default precision (16 digits), the main memory footprint of
+<strong>xintexpr</strong> is about one quarter of that at
+<code>2.0a1</code> (still about 2.5 times that at
+<code>1.4q</code>).</p>
+<p>The pre-<code>2.0</code> semantics of <code>\xintDigits</code> and
+<code>\xintSetDigits</code> are restored: only the starred variants also
+change the precision of the scientific libraries. These compute at a
+precision rounded up to a multiple of four, hence with double rounding
+if the target precision is not itself a multiple of four. Library
+reloads respect <code>\xintglobaldefstrue</code>. The commands
+<code>\xintreloadcalxlog</code> and <code>\xintreloadcalxtrig</code>
+replace <code>\xintreloadxintlog</code> and
+<code>\xintreloadxinttrig</code> (retained as aliases);
+<code>\xintreloadscilibs</code> is functional again. Above 100 digits, a
+reload warns and retains the library precision; initial loading uses 100
+digits. Arithmetic precision is unaffected.</p>
+<p>Integer exponents in <code>\calxeval</code> and
+<code>\xintfloateval</code> again normally use binary exponentiation at
+arithmetic precision rather than the logarithmic route, with a new
+native implementation (roughly twice as fast as the legacy one in
+typical cases at 16 digits).</p>
+<p>The user manual corrects the erroneous description of the inverse
+hyperbolic functions as reciprocals.</p>
 <h2 id="a1-20261101"><code>2.0a1 (2026/11/01)</code></h2>
 <p>This is a major release in which the internals have been entirely
 rewritten for speed. A new <strong>calx</strong> package provides the

@@ -1,11 +1,39 @@
 % CHANGE LOG
-% xint 2.0a1
-% 2026/11/01
+% xint 2.0a2
+% 2026/11/26
 
-    Source:  xint-calx.dtx 2.0a1 2026/11/01
+    Source:  xint-calx.dtx 2.0a2 2026/11/26
     Author:  Jean-François B.
     Info:    Expandable operations on big integers, decimals, fractions
     License: LPPL 1.3c
+
+
+`2.0a2 (2026/11/26)`
+----
+
+At the default precision (16 digits), the main memory footprint of
+**xintexpr** is about one quarter of that at `2.0a1` (still about
+2.5 times that at `1.4q`).
+
+The pre-`2.0` semantics of `\xintDigits` and `\xintSetDigits` are
+restored: only the starred variants also change the precision of the
+scientific libraries.  These compute at a precision rounded up to a
+multiple of four, hence with double rounding if the target precision is
+not itself a multiple of four.  Library reloads respect
+`\xintglobaldefstrue`.  The commands `\xintreloadcalxlog` and
+`\xintreloadcalxtrig` replace `\xintreloadxintlog` and
+`\xintreloadxinttrig` (retained as aliases); `\xintreloadscilibs` is
+functional again.  Above 100 digits, a reload warns and retains the
+library precision; initial loading uses 100 digits.  Arithmetic
+precision is unaffected.
+
+Integer exponents in `\calxeval` and `\xintfloateval` again normally
+use binary exponentiation at arithmetic precision rather than the
+logarithmic route, with a new native implementation (roughly twice
+as fast as the legacy one in typical cases at 16 digits).
+
+The user manual corrects the erroneous description of the inverse
+hyperbolic functions as reciprocals.
 
 `2.0a1 (2026/11/01)`
 ----

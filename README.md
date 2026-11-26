@@ -1,8 +1,8 @@
 % README
-% xint 2.0a1
-% 2026/11/01
+% xint 2.0a2
+% 2026/11/26
 
-    Source:  xint-calx.dtx 2.0a1 2026/11/01
+    Source:  xint-calx.dtx 2.0a2 2026/11/26
     Author:  Jean-François B.
     Info:    Expandable operations on big integers, decimals, fractions
     License: LPPL 1.3c
@@ -88,14 +88,31 @@ see the extracted `xint-calx.tex`.
 
 The recommended TeX directory structure is:
 
-    doc/generic/xint/xintchanges.md
     doc/generic/xint/README.md
     doc/generic/xint/xint-calx.pdf
+    doc/generic/xint/xintchanges.md
+
+    source/generic/xint/
     source/generic/xint/xint-calx.dtx
-    tex/generic/xint/xint*sty
-    tex/generic/xint/calx*sty
-    tex/generic/xint/{calxlog.tex, calxlogdata.tex}
-    tex/generic/xint/{calxtrig.tex, calxtrigdata.tex}
+
+    tex/generic/xint/calx.sty
+    tex/generic/xint/calxcore.sty
+    tex/generic/xint/calxfp.sty
+    tex/generic/xint/calxint.sty
+    tex/generic/xint/calxlog.tex
+    tex/generic/xint/calxlogdata.tex
+    tex/generic/xint/calxtrig.tex
+    tex/generic/xint/calxtrigdata.tex
+    tex/generic/xint/xint.sty
+    tex/generic/xint/xintbinhex.sty
+    tex/generic/xint/xintcfrac.sty
+    tex/generic/xint/xintcore.sty
+    tex/generic/xint/xintexpr.sty
+    tex/generic/xint/xintfrac.sty
+    tex/generic/xint/xintgcd.sty
+    tex/generic/xint/xintkernel.sty
+    tex/generic/xint/xintseries.sty
+    tex/generic/xint/xinttools.sty
 
 License
 =======
