@@ -1,12 +1,41 @@
 % CHANGE LOG
-% xint 2.0a2
-% 2026/11/26
+% xint 2.1
+% 2026/12/14
 
-    Source:  xint-calx.dtx 2.0a2 2026/11/26
+    Source:  xint-calx.dtx 2.1 2026/12/14
     Author:  Jean-François B.
     Info:    Expandable operations on big integers, decimals, fractions
     License: LPPL 1.3c
 
+`2.1 (2026/12/14)`
+----
+
+The main user-facing changes for this release are:
+
+- Trigonometry, both direct and inverse, has been extensively refactored
+  for precisions from `9` to `32`, with substantial gains in execution speed
+  for many functions.  This applies in particular to the default
+  configuration which does computations at a precision of `16` decimal
+  digits.
+
+- At the precision of `8` digits, logarithm, exponential, hyperbolic
+  functions and their inverses were all excessively accurate.  They now
+  behave roughly like trigonometric functions do at this precision,
+  bringing substantial speed gains.
+
+- Powers with integer exponents where computed at `2.0a1` via the
+  `exp`/`log` route, then at `2.0a2` only via binary exponentiation, in
+  order in particular to allow accurate polynomial evaluations also at
+  precisions larger than `100` digits (as such precisions are not
+  implemented by the `exp()` and `log()` functions).  But this induced
+  an execution speed penalty for moderately large integer exponents at
+  precisions less than `100` digits.  This has been fixed by using the
+  binary exponentiation route only for small signed integer exponents.
+
+There were some other improvements and numerous internal changes (in
+particular renamings) throughout the `calx` files.  For details, refer
+to the timeline entry in `xint-calx.pdf`.  A new file `calxdata.tex`
+holds data needed by both `calxlog.tex` and `calxtrig.tex`.
 
 `2.0a2 (2026/11/26)`
 ----

@@ -1,8 +1,8 @@
 % README
-% xint 2.0a2
-% 2026/11/26
+% xint 2.1
+% 2026/12/14
 
-    Source:  xint-calx.dtx 2.0a2 2026/11/26
+    Source:  xint-calx.dtx 2.1 2026/12/14
     Author:  Jean-François B.
     Info:    Expandable operations on big integers, decimals, fractions
     License: LPPL 1.3c
@@ -96,6 +96,7 @@ The recommended TeX directory structure is:
     source/generic/xint/xint-calx.dtx
 
     tex/generic/xint/calx.sty
+    tex/generic/xint/calxdata.tex
     tex/generic/xint/calxcore.sty
     tex/generic/xint/calxfp.sty
     tex/generic/xint/calxint.sty
@@ -117,7 +118,7 @@ The recommended TeX directory structure is:
 License
 =======
 
-Copyright © 2013-2022, 2025, 2026 Jean-François B.
+Copyright © 2013-2022, 2025-2026 Jean-François B.
 
 This Work may be distributed and/or modified under the
 conditions of the LaTeX Project Public License version 1.3c.

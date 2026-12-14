@@ -1,36 +1,37 @@
 Archive:  xint.tds.zip
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-        0  11-26-2026 20:57   doc/
-        0  11-26-2026 20:57   doc/generic/
-        0  11-26-2026 20:57   doc/generic/xint/
-   110520  11-26-2026 20:47   doc/generic/xint/xintchanges.md
-     4161  11-26-2026 18:10   doc/generic/xint/README.md
-  5823554  11-26-2026 20:50   doc/generic/xint/xint-calx.pdf
-        0  11-26-2026 20:57   source/
-        0  11-26-2026 20:57   source/generic/
-        0  11-26-2026 20:57   source/generic/xint/
-  2713138  11-26-2026 20:49   source/generic/xint/xint-calx.dtx
-        0  11-26-2026 20:57   tex/
-        0  11-26-2026 20:57   tex/generic/
-        0  11-26-2026 20:57   tex/generic/xint/
-    26952  11-26-2026 20:49   tex/generic/xint/xintbinhex.sty
-    30539  11-26-2026 20:49   tex/generic/xint/xintkernel.sty
-    48827  11-26-2026 20:49   tex/generic/xint/calxtrigdata.tex
-    24847  11-26-2026 20:49   tex/generic/xint/xintexpr.sty
-    92392  11-26-2026 20:49   tex/generic/xint/calxint.sty
-   141762  11-26-2026 20:49   tex/generic/xint/calxlog.tex
-    29988  11-26-2026 20:49   tex/generic/xint/xintcfrac.sty
-   112821  11-26-2026 20:49   tex/generic/xint/calxfp.sty
-    16782  11-26-2026 20:49   tex/generic/xint/xintcore.sty
-   192961  11-26-2026 20:49   tex/generic/xint/calx.sty
-    89389  11-26-2026 20:49   tex/generic/xint/calxlogdata.tex
-    12136  11-26-2026 20:49   tex/generic/xint/xintgcd.sty
-    84713  11-26-2026 20:49   tex/generic/xint/calxcore.sty
-   160084  11-26-2026 20:49   tex/generic/xint/calxtrig.tex
-    58980  11-26-2026 20:49   tex/generic/xint/xinttools.sty
-    86460  11-26-2026 20:49   tex/generic/xint/xintfrac.sty
-    12424  11-26-2026 20:49   tex/generic/xint/xintseries.sty
-    26828  11-26-2026 20:49   tex/generic/xint/xint.sty
+        0  12-14-2026 23:15   doc/
+        0  12-14-2026 23:15   doc/generic/
+        0  12-14-2026 23:15   doc/generic/xint/
+   111965  12-14-2026 23:13   doc/generic/xint/xintchanges.md
+     4190  12-14-2026 22:47   doc/generic/xint/README.md
+  6185108  12-14-2026 23:14   doc/generic/xint/xint-calx.pdf
+        0  12-14-2026 23:15   source/
+        0  12-14-2026 23:15   source/generic/
+        0  12-14-2026 23:15   source/generic/xint/
+  2835064  12-14-2026 23:13   source/generic/xint/xint-calx.dtx
+        0  12-14-2026 23:15   tex/
+        0  12-14-2026 23:15   tex/generic/
+        0  12-14-2026 23:15   tex/generic/xint/
+    26947  12-14-2026 23:13   tex/generic/xint/xintbinhex.sty
+    30534  12-14-2026 23:13   tex/generic/xint/xintkernel.sty
+    24935  12-14-2026 23:13   tex/generic/xint/calxtrigdata.tex
+    24867  12-14-2026 23:13   tex/generic/xint/xintexpr.sty
+    96892  12-14-2026 23:13   tex/generic/xint/calxint.sty
+   147929  12-14-2026 23:13   tex/generic/xint/calxlog.tex
+    29983  12-14-2026 23:13   tex/generic/xint/xintcfrac.sty
+   123827  12-14-2026 23:13   tex/generic/xint/calxfp.sty
+    17111  12-14-2026 23:13   tex/generic/xint/xintcore.sty
+   199538  12-14-2026 23:13   tex/generic/xint/calx.sty
+    89903  12-14-2026 23:13   tex/generic/xint/calxlogdata.tex
+    12131  12-14-2026 23:13   tex/generic/xint/xintgcd.sty
+    87713  12-14-2026 23:13   tex/generic/xint/calxcore.sty
+   196497  12-14-2026 23:13   tex/generic/xint/calxtrig.tex
+    34668  12-14-2026 23:13   tex/generic/xint/calxdata.tex
+    58975  12-14-2026 23:13   tex/generic/xint/xinttools.sty
+    86513  12-14-2026 23:13   tex/generic/xint/xintfrac.sty
+    12419  12-14-2026 23:13   tex/generic/xint/xintseries.sty
+    26925  12-14-2026 23:13   tex/generic/xint/xint.sty
 ---------                     -------
-  9900258                     31 files
+ 10464634                     32 files

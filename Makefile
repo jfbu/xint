@@ -150,7 +150,7 @@ TEXMF_home  = $(shell kpsewhich -var-value TEXMFHOME)
 packages = xintkernel.sty xintcore.sty xint.sty xintfrac.sty xintexpr.sty\
            xintgcd.sty xintbinhex.sty xintseries.sty xintcfrac.sty\
            xinttools.sty\
-           calxcore.sty calxint.sty calxfp.sty calx.sty\
+           calxcore.sty calxint.sty calxfp.sty calx.sty calxdata.tex\
            calxlog.tex calxlogdata.tex calxtrig.tex calxtrigdata.tex
 # Makefile.mk n'est pas mis dans $(extrated) pour éviter des messages
 # de make.  Les sty (aussi extraits) sont dans $(packages).
