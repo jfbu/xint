@@ -638,29 +638,37 @@ details, refer to the timeline entry in <code>xint-calx.pdf</code>. A
 new file <code>calxdata.tex</code> holds data needed by both
 <code>calxlog.tex</code> and <code>calxtrig.tex</code>.</p>
 <h2 id="a2-20261126"><code>2.0a2 (2026/11/26)</code></h2>
-<p>At the default precision (16 digits), the main memory footprint of
-<strong>xintexpr</strong> is about one quarter of that at
-<code>2.0a1</code> (still about 2.5 times that at
-<code>1.4q</code>).</p>
-<p>The pre-<code>2.0</code> semantics of <code>\xintDigits</code> and
-<code>\xintSetDigits</code> are restored: only the starred variants also
-change the precision of the scientific libraries. These compute at a
-precision rounded up to a multiple of four, hence with double rounding
-if the target precision is not itself a multiple of four. Library
-reloads respect <code>\xintglobaldefstrue</code>. The commands
-<code>\xintreloadcalxlog</code> and <code>\xintreloadcalxtrig</code>
-replace <code>\xintreloadxintlog</code> and
-<code>\xintreloadxinttrig</code> (retained as aliases);
-<code>\xintreloadscilibs</code> is functional again. Above 100 digits, a
-reload warns and retains the library precision; initial loading uses 100
-digits. Arithmetic precision is unaffected.</p>
-<p>Integer exponents in <code>\calxeval</code> and
-<code>\xintfloateval</code> again normally use binary exponentiation at
-arithmetic precision rather than the logarithmic route, with a new
-native implementation (roughly twice as fast as the legacy one in
-typical cases at 16 digits).</p>
-<p>The user manual corrects the erroneous description of the inverse
-hyperbolic functions as reciprocals.</p>
+<p>This whole section was badly formulated originally and was refactored
+after the <code>2.1</code> release, retroactively.</p>
+<ul>
+<li><p><code>xint 2.0a2</code> reduces the main-memory footprint of
+<code>2.0a1</code> by a factor of four (at its default precision of
+<code>16</code> digits). But, it remains about <code>2.5</code> times
+that of <code>xint 1.4q</code>.</p></li>
+<li><p>At a non multiple of four floating point precision, the
+scientific libraries use the tables for the next multiple of four
+precision.</p></li>
+<li><p>The pre-<code>2.0</code> semantics of <code>\xintDigits</code>
+and <code>\xintSetDigits</code> are restored: the starred variants are
+required to update the data tables of the scientific libraries to match
+the target precision.</p></li>
+<li><p>Library reloads respect <code>\xintglobaldefstrue</code>. The
+commands <code>\xintreloadcalxlog</code> and
+<code>\xintreloadcalxtrig</code> alias <code>\xintreloadxintlog</code>
+and <code>\xintreloadxinttrig</code> which are retained for backward
+compatibility. <code>\xintreloadscilibs</code> is functional again.
+Above <code>100</code> digits, a reload warns and retains the current
+library precision.</p></li>
+<li><p>Integer powers in <code>\calxeval</code> and
+<code>\xintfloateval</code> again have a dedicated implementation: only
+non-integer powers and exceptionally large integer exponents cause
+powers to use the <code>exp()</code> over <code>log()</code> route. This
+frees integer powers from being limited to precisions up to
+<code>100</code> digits, which is the maximum for <code>log()</code> and
+<code>exp()</code>.</p></li>
+<li><p>The user manual corrects the erroneous description of the inverse
+hyperbolic functions as reciprocals (a Gallicism).</p></li>
+</ul>
 <h2 id="a1-20261101"><code>2.0a1 (2026/11/01)</code></h2>
 <p>This is a major release in which the internals have been entirely
 rewritten for speed. A new <strong>calx</strong> package provides the
