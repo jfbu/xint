@@ -10,6 +10,8 @@
 `2.1 (2026/12/14)`
 ----
 
+*This section was slightly edited after the release.*
+
 The main user-facing changes for this release are:
 
 - Trigonometry, both direct and inverse, has been extensively refactored
@@ -30,7 +32,8 @@ The main user-facing changes for this release are:
   implemented by the `exp()` and `log()` functions).  But this induced
   an execution speed penalty for moderately large integer exponents at
   precisions less than `100` digits.  This has been fixed by using the
-  binary exponentiation route only for small signed integer exponents.
+  binary exponentiation route only for small signed integer exponents,
+  for precisions at most `100`, and always for greater precisions.
 
 There were some other improvements and numerous internal changes (in
 particular renamings) throughout the `calx` files.  For details, refer
@@ -40,8 +43,8 @@ holds data needed by both `calxlog.tex` and `calxtrig.tex`.
 `2.0a2 (2026/11/26)`
 ----
 
-This whole section was badly formulated originally and was refactored
-after the `2.1` release, retroactively.
+*This whole section was badly formulated originally and was refactored
+after the `2.1` release, retroactively.*
 
 - `xint 2.0a2` reduces the main-memory footprint of `2.0a1` by a factor
   of four (at its default precision of `16` digits).  But, it remains

@@ -609,6 +609,7 @@ Author:  Jean-François B.
 Info:    Expandable operations on big integers, decimals, fractions
 License: LPPL 1.3c</code></pre>
 <h2 id="section"><code>2.1 (2026/12/14)</code></h2>
+<p><i>This section was slightly edited after the release.</i></p>
 <p>The main user-facing changes for this release are:</p>
 <ul>
 <li><p>Trigonometry, both direct and inverse, has been extensively
@@ -630,7 +631,8 @@ implemented by the <code>exp()</code> and <code>log()</code> functions).
 But this induced an execution speed penalty for moderately large integer
 exponents at precisions less than <code>100</code> digits. This has been
 fixed by using the binary exponentiation route only for small signed
-integer exponents.</p></li>
+integer exponents, for precisions at most <code>100</code>, and always
+for greater precisions.</p></li>
 </ul>
 <p>There were some other improvements and numerous internal changes (in
 particular renamings) throughout the <code>calx</code> files. For
@@ -638,8 +640,8 @@ details, refer to the timeline entry in <code>xint-calx.pdf</code>. A
 new file <code>calxdata.tex</code> holds data needed by both
 <code>calxlog.tex</code> and <code>calxtrig.tex</code>.</p>
 <h2 id="a2-20261126"><code>2.0a2 (2026/11/26)</code></h2>
-<p>This whole section was badly formulated originally and was refactored
-after the <code>2.1</code> release, retroactively.</p>
+<p><i>This whole section was badly formulated originally and was refactored
+after the <code>2.1</code> release, retroactively.</i></p>
 <ul>
 <li><p><code>xint 2.0a2</code> reduces the main-memory footprint of
 <code>2.0a1</code> by a factor of four (at its default precision of
