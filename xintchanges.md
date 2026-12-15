@@ -23,7 +23,7 @@ The main user-facing changes for this release are:
   behave roughly like trigonometric functions do at this precision,
   bringing substantial speed gains.
 
-- Powers with integer exponents where computed at `2.0a1` via the
+- Powers with integer exponents were computed at `2.0a1` via the
   `exp`/`log` route, then at `2.0a2` only via binary exponentiation, in
   order in particular to allow accurate polynomial evaluations also at
   precisions larger than `100` digits (as such precisions are not
