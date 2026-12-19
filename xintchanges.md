@@ -1,11 +1,23 @@
 % CHANGE LOG
-% xint 2.1
-% 2026/12/14
+% xint 2.2
+% 2026/12/21
 
-    Source:  xint-calx.dtx 2.1 2026/12/14
+    Source:  xint-calx.dtx 2.2 2026/12/21
     Author:  Jean-François B.
     Info:    Expandable operations on big integers, decimals, fractions
     License: LPPL 1.3c
+
+`2.2 (2026/12/21)`
+----
+
+**calxlog** was refactored for precisions `P=9` to `P=32` to reduce
+the memory footprint. At the default precision `P=16`, the memory
+occupied by **xintexpr** and its loaded dependencies was reduced
+by about `12%` and is now about `2.2` times what it was prior to
+release `2.0`.
+
+The source code part in `xint-calx.pdf` has better sectioning and the
+source code itself received a number of improvements.
 
 `2.1 (2026/12/14)`
 ----
@@ -48,7 +60,7 @@ after the `2.1` release, retroactively.*
 
 - `xint 2.0a2` reduces the main-memory footprint of `2.0a1` by a factor
   of four (at its default precision of `16` digits).  But, it remains
-  about `2.5` times that of `xint 1.4q`.
+  about `2.5` times that of `xint 1.4q`.`
 
 - At a non multiple of four floating point precision, the scientific
   libraries use the tables for the next multiple of four precision.
@@ -111,12 +123,10 @@ has essentially exhausted the time he could reasonably devote to the
 project for now. Further improvements may come at some future date,
 but how distant that date may be, the author does not know.
 
-
 `1.4q (2026/10/31)`
 ----
 
 *This version was never released to CTAN.*
-
 
 ### Bug fixes
 

@@ -1,8 +1,8 @@
 % README
-% xint 2.1
-% 2026/12/14
+% xint 2.2
+% 2026/12/21
 
-    Source:  xint-calx.dtx 2.1 2026/12/14
+    Source:  xint-calx.dtx 2.2 2026/12/21
     Author:  Jean-François B.
     Info:    Expandable operations on big integers, decimals, fractions
     License: LPPL 1.3c
