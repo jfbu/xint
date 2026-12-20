@@ -41,7 +41,7 @@ The way of loading `calx` or `xintexpr` depends on whether you are using
 
 - with `LaTeX`, add `\usepackage{calx}` (or `xintexpr` if you want
   `\xinteval`) to the document preamble,
-- else, do `\input calx.sty` (or `xintexpr`).
+- else, do `\input calx.sty` (or `\input xintexpr.sty`).
 
 
 The user can employ `calx/xintexpr` with either one of `etex`, `pdftex`,
