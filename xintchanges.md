@@ -1,5 +1,5 @@
 % CHANGE LOG
-% xint 2.2
+% [xint 2.2](https://ctan.org/pkg/xint)
 % 2026/12/21
 
     Source:  xint-calx.dtx 2.2 2026/12/21
